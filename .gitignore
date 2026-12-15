@@ -1,0 +1,12 @@
+*.asv
+*.slxc
+*.autosave
+slprj/
+*.mat
+*.mex*
+*.log
+*.slx.r*
+*_ert_rtw/
+*_grt_rtw/
+flight/rendezvous/Project4_LQG.slx
+flight/rendezvous/Orbit_Renderer.html
